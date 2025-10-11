@@ -1,0 +1,20 @@
+audience:
+  - breaker
+  - builder
+leaders:
+  - name: Godfrey Nolan
+    email: Godfrey.Nolan@owasp.org
+    github: godfreynolan
+level: 2
+name: OWASP Top 10 Drone Security Risks
+pitch: A very brief, one-line description of your project
+repositories:
+  - name: www-project-top-10-drone-security-risks
+    url: https://github.com/OWASP/www-project-top-10-drone-security-risks
+    description: OWASP Foundation web repository
+tags:
+  - example-tag
+  - custom-tag-1
+  - custom-tag-2
+type: documentation
+website: https://owasp.org/www-project-top-10-drone-security-risks
